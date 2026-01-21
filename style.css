@@ -1,0 +1,209 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    font-weight: bold;
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 10;
+}
+
+/* Profile Section */
+.profile-section {
+    padding: 10px 15px;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.profile-pic {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #dbdbdb;
+    margin-right: 20px;
+}
+
+.stats {
+    display: flex;
+    flex-grow: 1;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.stats div b {
+    display: block;
+    font-size: 16px;
+}
+
+.stats div span {
+    font-size: 13px;
+    color: #262626;
+}
+
+.university-name {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.bio-text {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.hashtag {
+    color: #00376b;
+}
+
+/* Dashboard */
+.professional-dashboard {
+    background-color: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.dashboard-title {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.dashboard-sub {
+    color: #616161;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    flex: 1;
+    background: #efefef;
+    border: none;
+    padding: 7px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Highlights - FIXED ALIGNMENT */
+.highlights {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 0 15px 0;
+    scrollbar-width: none;
+}
+
+.highlights::-webkit-scrollbar {
+    display: none;
+}
+
+.highlight-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Memastikan teks & gambar center secara vertikal */
+    min-width: 75px; /* Sedikit lebar agar teks tidak terpotong */
+    text-align: center;
+}
+
+.highlight-item span {
+    font-size: 11px;
+    margin-top: 5px;
+    width: 100%;
+    display: block;
+    white-space: nowrap; /* Mencegah teks turun aneh jika panjang */
+}
+
+.circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid #dbdbdb;
+    padding: 3px;
+    object-fit: cover;
+}
+
+.add-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background: #fff;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #dbdbdb;
+}
+
+.tabs button {
+    background: none;
+    border: none;
+    padding: 12px;
+    font-size: 20px;
+    flex: 1;
+    cursor: pointer;
+}
+
+.tabs .active {
+    border-bottom: 1px solid black;
+}
+
+/* Grid Layout - RESPONSIVE GUTTER */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* Mobile: Tanpa Gutter */
+    gap: 1px; 
+}
+
+.grid img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+}
+
+/* Desktop/Tablet View (Gutter ditambahkan di sini) */
+@media (min-width: 601px) {
+    .grid {
+        gap: 15px; /* Gutter untuk tampilan desktop */
+        padding: 0 5px;
+    }
+}
